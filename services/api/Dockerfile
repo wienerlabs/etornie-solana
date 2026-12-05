@@ -6,7 +6,7 @@
 # scripts/nft/**, package.json, yarn.lock).
 
 # ── Stage 1: install Node deps for the NFT subprocess ─────────────────
-FROM node:20-slim AS node-deps
+FROM node:24-slim AS node-deps
 WORKDIR /repo
 RUN apt-get update && apt-get install -y --no-install-recommends \
         python3 make g++ git ca-certificates \
